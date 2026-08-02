@@ -4,11 +4,11 @@ cask "prem-down" do
 
   on_macos do
     on_intel do
-      sha256 "2a365515599a5e0aa6091ab04412e1b883c6886ee60b0718c0ba9a07647075bd"
+      sha256 "d210d762dbd68bb37cc155c1e042d0a7ae3c3dc071be9a26c5648aa41aade0c9"
       url "https://github.com/lucuma13/prem-down/releases/download/v#{version}/prem-down_binary_macos_amd64.tar.gz"
     end
     on_arm do
-      sha256 "3ac9ea1e52ef76b5d887e92ff7deeb63d33a4ab857fe506e2f8e7cb80cc6121f"
+      sha256 "a84a176d136a769a3446c031a72cca89dbf9bc36b45ad6a4b84e5d78c15418ba"
       url "https://github.com/lucuma13/prem-down/releases/download/v#{version}/prem-down_binary_macos_arm64.tar.gz"
     end
   end
