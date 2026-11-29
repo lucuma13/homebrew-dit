@@ -10,7 +10,6 @@ class DitMate < Formula
   depends_on "exiftool"
   depends_on "ffmpeg"
   depends_on "media-info"
-  depends_on "redcine-x-pro"
   depends_on "python@3.15"
 
   resource "packaging" do
